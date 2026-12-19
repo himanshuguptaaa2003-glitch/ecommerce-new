@@ -1,0 +1,300 @@
+{
+  "categories": [
+    {
+      "name": "Dresses",
+      "slug": "dresses",
+      "emoji": "👗"
+    },
+    {
+      "name": "Tops",
+      "slug": "tops",
+      "emoji": "👚"
+    },
+    {
+      "name": "Bags",
+      "slug": "bags",
+      "emoji": "👜"
+    },
+    {
+      "name": "Jewellery",
+      "slug": "jewellery",
+      "emoji": "💍"
+    },
+    {
+      "name": "Beauty",
+      "slug": "beauty",
+      "emoji": "💄"
+    },
+    {
+      "name": "Footwear",
+      "slug": "footwear",
+      "emoji": "👠"
+    }
+  ],
+  "products": [
+    {
+      "name": "Black Women's Gown",
+      "slug": "black-women-s-gown",
+      "description": "The Black Women's Gown is an elegant and timeless evening gown. With a sleek black design, it's perfect for formal events and special occasions, exuding sophistication and style.",
+      "price": 10799,
+      "mrp": 17299,
+      "image": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women%27s-gown/thumbnail.webp",
+      "stock": 2,
+      "rating": 3.64,
+      "category": "dresses"
+    },
+    {
+      "name": "Corset Leather With Skirt",
+      "slug": "corset-leather-with-skirt",
+      "description": "The Corset Leather With Skirt is a bold and edgy ensemble that combines a stylish corset with a matching skirt. Ideal for fashion-forward individuals, it makes a statement at any event.",
+      "price": 7499,
+      "mrp": 11999,
+      "image": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/thumbnail.webp",
+      "stock": 7,
+      "rating": 3.05,
+      "category": "dresses"
+    },
+    {
+      "name": "Corset With Black Skirt",
+      "slug": "corset-with-black-skirt",
+      "description": "The Corset With Black Skirt is a chic and versatile outfit that pairs a fashionable corset with a classic black skirt. It offers a trendy and coordinated look for various occasions.",
+      "price": 6599,
+      "mrp": 10599,
+      "image": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/thumbnail.webp",
+      "stock": 10,
+      "rating": 4.52,
+      "category": "dresses"
+    },
+    {
+      "name": "Dress Pea",
+      "slug": "dress-pea",
+      "description": "The Dress Pea is a stylish and comfortable dress with a pea pattern. Perfect for casual outings, it adds a playful and fun element to your wardrobe, making it a great choice for day-to-day wear.",
+      "price": 4099,
+      "mrp": 6599,
+      "image": "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/thumbnail.webp",
+      "stock": 8,
+      "rating": 4.88,
+      "category": "dresses"
+    },
+    {
+      "name": "Blue Frock",
+      "slug": "blue-frock",
+      "description": "The Blue Frock is a charming and stylish dress for various occasions. With a vibrant blue color and a comfortable design, it adds a touch of elegance to your wardrobe.",
+      "price": 2499,
+      "mrp": 3999,
+      "image": "https://cdn.dummyjson.com/product-images/tops/blue-frock/thumbnail.webp",
+      "stock": 4,
+      "rating": 4.17,
+      "category": "tops"
+    },
+    {
+      "name": "Girl Summer Dress",
+      "slug": "girl-summer-dress",
+      "description": "The Girl Summer Dress is a cute and breezy dress designed for warm weather. With playful patterns and lightweight fabric, it's perfect for keeping cool and stylish during the summer.",
+      "price": 1699,
+      "mrp": 2699,
+      "image": "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/thumbnail.webp",
+      "stock": 20,
+      "rating": 4.77,
+      "category": "tops"
+    },
+    {
+      "name": "Gray Dress",
+      "slug": "gray-dress",
+      "description": "The Gray Dress is a versatile and chic option for various occasions. With a neutral gray color, it can be dressed up or down, making it a wardrobe staple for any fashion-forward individual.",
+      "price": 2899,
+      "mrp": 4599,
+      "image": "https://cdn.dummyjson.com/product-images/tops/gray-dress/thumbnail.webp",
+      "stock": 7,
+      "rating": 2.72,
+      "category": "tops"
+    },
+    {
+      "name": "Short Frock",
+      "slug": "short-frock",
+      "description": "The Short Frock is a playful and trendy dress with a shorter length. Ideal for casual outings or special occasions, it combines style and comfort for a fashionable look.",
+      "price": 2099,
+      "mrp": 3399,
+      "image": "https://cdn.dummyjson.com/product-images/tops/short-frock/thumbnail.webp",
+      "stock": 24,
+      "rating": 3.23,
+      "category": "tops"
+    },
+    {
+      "name": "Blue Women's Handbag",
+      "slug": "blue-women-s-handbag",
+      "description": "The Blue Women's Handbag is a stylish and spacious accessory for everyday use. With a vibrant blue color and multiple compartments, it combines fashion and functionality.",
+      "price": 4099,
+      "mrp": 6599,
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women%27s-handbag/thumbnail.webp",
+      "stock": 3,
+      "rating": 2.92,
+      "category": "bags"
+    },
+    {
+      "name": "Heshe Women's Leather Bag",
+      "slug": "heshe-women-s-leather-bag",
+      "description": "The Heshe Women's Leather Bag is a luxurious and high-quality leather bag for the sophisticated woman. With a timeless design and durable craftsmanship, it's a versatile accessory.",
+      "price": 10799,
+      "mrp": 17299,
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women%27s-leather-bag/thumbnail.webp",
+      "stock": 26,
+      "rating": 4.92,
+      "category": "bags"
+    },
+    {
+      "name": "Prada Women Bag",
+      "slug": "prada-women-bag",
+      "description": "The Prada Women Bag is an iconic designer bag that exudes elegance and luxury. Crafted with precision and featuring the Prada logo, it's a statement piece for fashion enthusiasts.",
+      "price": 49799,
+      "mrp": 79699,
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/thumbnail.webp",
+      "stock": 2,
+      "rating": 2.71,
+      "category": "bags"
+    },
+    {
+      "name": "White Faux Leather Backpack",
+      "slug": "white-faux-leather-backpack",
+      "description": "The White Faux Leather Backpack is a trendy and practical backpack for the modern woman. With a sleek white design and ample storage space, it's perfect for both casual and on-the-go styles.",
+      "price": 3299,
+      "mrp": 5299,
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp",
+      "stock": 16,
+      "rating": 3.36,
+      "category": "bags"
+    },
+    {
+      "name": "Green Crystal Earring",
+      "slug": "green-crystal-earring",
+      "description": "The Green Crystal Earring is a dazzling accessory that features a vibrant green crystal. With a classic design, it adds a touch of elegance to your ensemble, perfect for formal or special occasions.",
+      "price": 2499,
+      "mrp": 3999,
+      "image": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/thumbnail.webp",
+      "stock": 6,
+      "rating": 3.96,
+      "category": "jewellery"
+    },
+    {
+      "name": "Green Oval Earring",
+      "slug": "green-oval-earring",
+      "description": "The Green Oval Earring is a stylish and versatile accessory with a unique oval shape. Whether for casual or dressy occasions, its green hue and contemporary design make it a standout piece.",
+      "price": 2099,
+      "mrp": 3399,
+      "image": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/thumbnail.webp",
+      "stock": 25,
+      "rating": 3.57,
+      "category": "jewellery"
+    },
+    {
+      "name": "Tropical Earring",
+      "slug": "tropical-earring",
+      "description": "The Tropical Earring is a fun and playful accessory inspired by tropical elements. Featuring vibrant colors and a lively design, it's perfect for adding a touch of summer to your look.",
+      "price": 1699,
+      "mrp": 2699,
+      "image": "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/thumbnail.webp",
+      "stock": 3,
+      "rating": 4.4,
+      "category": "jewellery"
+    },
+    {
+      "name": "Women's Wrist Watch",
+      "slug": "women-s-wrist-watch",
+      "description": "The Women's Wrist Watch is a versatile and fashionable timepiece for everyday wear. With a comfortable strap and a simple yet elegant design, it complements various styles.",
+      "price": 10799,
+      "mrp": 17299,
+      "image": "https://cdn.dummyjson.com/product-images/womens-watches/women%27s-wrist-watch/thumbnail.webp",
+      "stock": 14,
+      "rating": 3.52,
+      "category": "jewellery"
+    },
+    {
+      "name": "Essence Mascara Lash Princess",
+      "slug": "essence-mascara-lash-princess",
+      "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+      "price": 799,
+      "mrp": 1299,
+      "image": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+      "stock": 26,
+      "rating": 2.56,
+      "category": "beauty"
+    },
+    {
+      "name": "Eyeshadow Palette with Mirror",
+      "slug": "eyeshadow-palette-with-mirror",
+      "description": "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks. With a built-in mirror, it's convenient for on-the-go makeup application.",
+      "price": 1699,
+      "mrp": 2699,
+      "image": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp",
+      "stock": 11,
+      "rating": 2.86,
+      "category": "beauty"
+    },
+    {
+      "name": "Powder Canister",
+      "slug": "powder-canister",
+      "description": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.",
+      "price": 1199,
+      "mrp": 1899,
+      "image": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp",
+      "stock": 16,
+      "rating": 4.64,
+      "category": "beauty"
+    },
+    {
+      "name": "Red Lipstick",
+      "slug": "red-lipstick",
+      "description": "The Red Lipstick is a classic and bold choice for adding a pop of color to your lips. With a creamy and pigmented formula, it provides a vibrant and long-lasting finish.",
+      "price": 1099,
+      "mrp": 1799,
+      "image": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp",
+      "stock": 18,
+      "rating": 4.36,
+      "category": "beauty"
+    },
+    {
+      "name": "Black & Brown Slipper",
+      "slug": "black-brown-slipper",
+      "description": "The Black & Brown Slipper is a comfortable and stylish choice for casual wear. Featuring a blend of black and brown colors, it adds a touch of sophistication to your relaxation.",
+      "price": 1699,
+      "mrp": 2699,
+      "image": "https://cdn.dummyjson.com/product-images/womens-shoes/black-%26-brown-slipper/thumbnail.webp",
+      "stock": 5,
+      "rating": 2.53,
+      "category": "footwear"
+    },
+    {
+      "name": "Calvin Klein Heel Shoes",
+      "slug": "calvin-klein-heel-shoes",
+      "description": "Calvin Klein Heel Shoes are elegant and sophisticated, designed for formal occasions. With a classic design and high-quality materials, they complement your stylish ensemble.",
+      "price": 6599,
+      "mrp": 10599,
+      "image": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/thumbnail.webp",
+      "stock": 20,
+      "rating": 4.92,
+      "category": "footwear"
+    },
+    {
+      "name": "Golden Shoes Woman",
+      "slug": "golden-shoes-woman",
+      "description": "The Golden Shoes for Women are a glamorous choice for special occasions. Featuring a golden hue and stylish design, they add a touch of luxury to your outfit.",
+      "price": 4099,
+      "mrp": 6599,
+      "image": "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/thumbnail.webp",
+      "stock": 15,
+      "rating": 3.26,
+      "category": "footwear"
+    },
+    {
+      "name": "Pampi Shoes",
+      "slug": "pampi-shoes",
+      "description": "Pampi Shoes offer a blend of comfort and style for everyday use. With a versatile design, they are suitable for various casual occasions, providing a trendy and relaxed look.",
+      "price": 2499,
+      "mrp": 3999,
+      "image": "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/thumbnail.webp",
+      "stock": 26,
+      "rating": 3.05,
+      "category": "footwear"
+    }
+  ]
+}

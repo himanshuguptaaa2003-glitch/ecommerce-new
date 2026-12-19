@@ -1,0 +1,142 @@
+// Jahnvi's Shopper Stop — database schema
+//
+// Three decisions worth knowing:
+// 1. Money is stored as WHOLE RUPEES in an Int, never a Float. Floats can't
+//    represent most decimal amounts exactly, and the rounding error grows as
+//    you add up a cart.
+// 2. OrderItem COPIES the product's name, price and image at purchase time.
+//    If a product is renamed or repriced later, old invoices must not change.
+// 3. Every relation cascades on delete, and every foreign key is indexed so
+//    lookups like "all orders for this user" stay fast.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model User {
+  id           String         @id @default(cuid())
+  name         String
+  email        String         @unique
+  passwordHash String
+  isAdmin      Boolean        @default(false)
+  createdAt    DateTime       @default(now())
+  reviews      Review[]
+  cartItems    CartItem[]
+  wishlist     WishlistItem[]
+  orders       Order[]
+}
+
+model Category {
+  id       String    @id @default(cuid())
+  name     String
+  slug     String    @unique
+  emoji    String    @default("🎀")
+  products Product[]
+}
+
+model Product {
+  id          String         @id @default(cuid())
+  name        String
+  slug        String         @unique
+  description String
+  price       Int // whole rupees — see note 1
+  mrp         Int? // original price, for the discount badge
+  image       String
+  stock       Int            @default(10)
+  isFeatured  Boolean        @default(false)
+  createdAt   DateTime       @default(now())
+  categoryId  String
+  category    Category       @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  reviews     Review[]
+  cartItems   CartItem[]
+  wishlisted  WishlistItem[]
+  orderItems  OrderItem[]
+
+  @@index([categoryId])
+}
+
+model Review {
+  id        String   @id @default(cuid())
+  rating    Int // 1-5
+  comment   String
+  createdAt DateTime @default(now())
+  userId    String
+  productId String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, productId])
+  @@index([productId])
+}
+
+model CartItem {
+  id        String  @id @default(cuid())
+  qty       Int     @default(1)
+  userId    String
+  productId String
+  user      User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, productId])
+  @@index([productId])
+}
+
+model WishlistItem {
+  id        String   @id @default(cuid())
+  createdAt DateTime @default(now())
+  userId    String
+  productId String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, productId])
+  @@index([productId])
+}
+
+enum OrderStatus {
+  PLACED
+  SHIPPED
+  DELIVERED
+  CANCELLED
+}
+
+model Order {
+  id         String      @id @default(cuid())
+  total      Int // whole rupees
+  status     OrderStatus @default(PLACED)
+  fullName   String
+  phone      String
+  address    String
+  city       String
+  pincode    String
+  payMethod  String
+  paymentRef String
+  createdAt  DateTime    @default(now())
+  userId     String
+  user       User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  items      OrderItem[]
+
+  @@index([userId])
+}
+
+// name, price and image are COPIES — see note 2
+model OrderItem {
+  id        String  @id @default(cuid())
+  name      String
+  price     Int
+  qty       Int
+  image     String
+  orderId   String
+  productId String
+  order     Order   @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([orderId])
+  @@index([productId])
+}
