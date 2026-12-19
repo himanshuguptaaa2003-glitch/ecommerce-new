@@ -1,6 +1,7 @@
 "use client";
 
-import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { usePathname, useSearchParams } from "next/navigation";
+import { useRouter } from "@/components/NavProgress";
 
 const PRICES = [
   { label: "Under ₹1,000", min: "", max: "1000" },

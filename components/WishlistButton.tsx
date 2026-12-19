@@ -1,6 +1,7 @@
 "use client";
 
-import { usePathname, useRouter } from "next/navigation";
+import { usePathname } from "next/navigation";
+import { useRouter } from "@/components/NavProgress";
 import { useState } from "react";
 
 export default function WishlistButton({ productId, initial, large }: { productId: string; initial: boolean; large?: boolean }) {

@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useSearchParams } from "next/navigation";
+import { useRouter } from "@/components/NavProgress";
 import { useState } from "react";
 
 export default function AuthForm({ mode }: { mode: "login" | "signup" }) {

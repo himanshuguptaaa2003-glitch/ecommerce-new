@@ -1,6 +1,6 @@
 "use client";
 
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/components/NavProgress";
 import { useState } from "react";
 
 type Category = { id: string; name: string; emoji: string };
